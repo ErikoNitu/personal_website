@@ -1,5 +1,4 @@
-const PAPER_URL =
-  'https://events.roedu.net/event/9/papers/787/files/919-Beyond__Let_It_Crash__An_Empirical_Study_of_the_Reliability_of_Supervised_Recovery_in_Elixir_OTP.pdf'
+const PAPER_URL = 'https://events.roedu.net/event/9/contributions/787/'
 
 const findings = [
   { value: '112', label: 'fault-injection experiments' },
