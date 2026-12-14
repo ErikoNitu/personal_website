@@ -1,5 +1,10 @@
 const awards_cs = [
   {
+    title: 'Smarthack PPC Challenge',
+    year: '2026',
+    description: '2nd Place in the PPC Challenge at Smarthack',
+  },
+  {
     title: 'HackITAll Amazon Games Challenge',
     year: '2025',
     description: '2nd Place after creating Exillion, a 2D game under the theme "1HP"',
@@ -7,7 +12,7 @@ const awards_cs = [
   {
     title: 'HackITAll SAP Challenge',
     year: '2025',
-    description: 'Awarded Mention after building a system to optimize rotable kit logistics in a hub-and-spoke network',
+    description: 'Mention 4th Place after building a system to optimize rotable kit logistics in a hub-and-spoke network',
   },
   {
     title: 'NXP Autonomous Cars Course',

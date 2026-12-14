@@ -14,7 +14,7 @@ function App() {
     return (
       <div className="cv-container">
         <iframe
-          src="/CV_Eriko_Nitu.pdf"
+          src="/certificates/CV_ErikoNitu.pdf"
           title="CV"
           className="cv-frame"
         />
