@@ -1,5 +1,7 @@
 import './App.css'
 import Description from './components/Description'
+import Experience from './components/Experience'
+import Research from './components/Research'
 import Projects from './components/Projects'
 import Awards from './components/Awards'
 import CommitsHistory from './components/CommitsHistory'
@@ -30,6 +32,10 @@ function App() {
       <Navbar />
 
       <Description />
+
+      <Experience />
+
+      <Research />
 
       <Projects />
 

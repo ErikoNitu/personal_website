@@ -1,18 +1,24 @@
+const highlights = [
+  { value: 'PDQ', label: 'SWE Intern · return offer' },
+  { value: 'ACS UPB', label: 'Teaching Assistant' },
+  { value: 'RoEduNet 2026', label: 'Published paper' },
+  { value: 'Ashihara Karate', label: 'World Champion' },
+]
 
 function Description() {
   return (
     <section className="description">
       <div className="description-text">
-        <p className="description-title">Description</p>
+        <p className="description-title">Computer Science &amp; Engineering @ ACS UPB</p>
 
         <h1>Eriko Nitu</h1>
 
         <p>
-          Computer engineering student, professional athlete and driven programmer fueled by 
+          Computer engineering student, professional athlete and driven programmer fueled by
           technology and innovation, with a sharp eye for details and a passion for building great projects.
-          I have always been actively involved in the programming field, enriching my knowledge with every 
-          oportunity that comes my way. I am also a Ashihara Karate World Champion and currently a karate trainer,
-          bringing discipline, leadership, focus and a competitive mindset into everything I do, both in sports 
+          I have always been actively involved in the programming field, enriching my knowledge with every
+          opportunity that comes my way. I am also an Ashihara Karate World Champion and currently a karate trainer,
+          bringing discipline, leadership, focus and a competitive mindset into everything I do, both in sports
           and in engineering.
         </p>
 
@@ -25,6 +31,15 @@ function Description() {
             See Projects
           </a>
         </div>
+
+        <dl className="highlights">
+          {highlights.map((item) => (
+            <div key={item.value}>
+              <dt>{item.value}</dt>
+              <dd>{item.label}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
 
       <div className="profile-photo">

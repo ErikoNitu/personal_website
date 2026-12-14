@@ -21,6 +21,12 @@ function Navbar() {
                 id="primary-navigation"
                 className={`nav-links${isNavOpen ? ' open' : ''}`}
             >
+                <a href="#experience" onClick={() => setIsNavOpen(false)}>
+                	Experience
+                </a>
+                <a href="#research" onClick={() => setIsNavOpen(false)}>
+                	Research
+                </a>
                 <a href="#projects" onClick={() => setIsNavOpen(false)}>
                 	Projects
                 </a>
