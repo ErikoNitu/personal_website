@@ -33,7 +33,7 @@ function Navbar() {
                 <a href="#contact" onClick={() => setIsNavOpen(false)}>
                 	Contact
                 </a>
-                <a href="/CV" target="_blank" rel="noopener noreferrer" onClick={() => setIsNavOpen(false)}>
+                <a href="/CV.pdf" target="_blank" rel="noopener noreferrer" onClick={() => setIsNavOpen(false)}>
                     CV
                 </a>
             </div>

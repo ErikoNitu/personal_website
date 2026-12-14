@@ -10,18 +10,6 @@ import Navbar from './components/Navbar'
 function App() {
   const path = window.location.pathname
 
-  if (path === '/CV') {
-    return (
-      <div className="cv-container">
-        <iframe
-          src="/certificates/CV_ErikoNitu.pdf"
-          title="CV"
-          className="cv-frame"
-        />
-      </div>
-    )
-  }
-
   if (path === '/commits') {
      return <CommitsHistory />
   }

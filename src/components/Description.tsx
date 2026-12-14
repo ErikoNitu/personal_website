@@ -17,7 +17,7 @@ function Description() {
         </p>
 
         <div className="description-buttons">
-          <a href="/CV" className="first-button" target="_blank" rel="noopener noreferrer">
+          <a href="/CV.pdf" className="first-button" target="_blank" rel="noopener noreferrer">
             View CV
           </a>
 
